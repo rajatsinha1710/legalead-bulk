@@ -1,0 +1,22 @@
+{
+  "license": "UNLICENSED",
+  "name": "legalead",
+  "private": true,
+  "type": "module",
+  "types": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "start": "node source/main.js",
+    "start:old": "node source/main.old.js"
+  },
+  "dependencies": {
+    "pending-xhr-puppeteer": "3.0.0",
+    "puppeteer": "24.10.2",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-recaptcha": "^3.6.8",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "user-agents": "1.1.582",
+    "yaml": "2.8.0"
+  },
+  "packageManager": "pnpm@9.9.0+sha512.60c18acd138bff695d339be6ad13f7e936eea6745660d4cc4a776d5247c540d0edee1a563695c183a66eb917ef88f2b4feb1fc25f32a7adcadc7aaf3438e99c1"
+}

@@ -1,0 +1,66 @@
+## Home page ##
+startUrl: "https://www.court.gov.il/ngcs.web.site/homepage.aspx"
+
+acceptAgreement: "#btUploadDocumentsConfirm"
+verdictLocalization: "#Header1_UpperMenu1_btnVerdictLocalization.btn.btn-NGCS-ToolBar"
+
+## Search page ##
+
+locateByParameters: "a[href='#tabOrderDetails']"
+locateCase: "#ButtonsGroup1_btnLocate"
+
+choose:
+  court:
+    select: "#LocateByParameters1_ddlSelectCourt" # בית משפט
+    value: "32" # שלום תל אביב - יפו
+
+  proceeding:
+    select: "#LocateByParameters1_ddlSelectProceeding" # הליך
+    value: "1" # אזרחי
+
+  decisionType:
+    select: "#LocateByParameters1_ddlDecisionType" # סוג החלטה
+    value: "2" # פסק דין
+
+  fundementalDecision:
+    label: "label[for='LocateByParameters1_rbFundamentalDecision']" # החלטה מהותית
+
+  date:
+    daysAgo: 5
+    from: "#LocateByParameters1_dateFrom"
+    to: "#LocateByParameters1_DateTo"
+
+searchForm:
+  - type: "select"
+    selector: "#LocateByParameters1_ddlSelectCourt" # בית משפט
+    value: "32" # שלום תל אביב - יפו
+
+  - type: "select"
+    selector: "#LocateByParameters1_ddlSelectProceeding" # הליך
+    value: "1" # אזרחי
+
+  - type: "select"
+    selector: "#LocateByParameters1_ddlDecisionType" # סוג החלטה
+    value: "2" # פסק דין
+
+  - type: "label"
+    selector: "label[for='LocateByParameters1_rbFundamentalDecision']" # החלטה מהותית
+
+  - type: "date"
+    selector: "#LocateByParameters1_dateFrom"
+    value: 5 # days ago
+
+  - type: "date"
+    selector: "#LocateByParameters1_DateTo"
+    value: 1 # yesterday
+
+## Results page ##
+
+acceptDecisionsOverflow: "#MessageLS_LocateDecisionsOverflow a#returnFocus.modal_close2.modal_ReturnMessageClose"
+decisionCheckbox: "#LocateDecisionsGrid div[role='row'] div[role='gridcell'][aria-colindex='12'] input[type='checkbox']"
+decisionDownloadBtn: "#btnDownloadWordDocs"
+descisionDownloadDialog: "?Word האם לבצע הורדת המסמכים כמסמכי"
+decisionOpenInNewTab: "#LocateDecisionsGrid a img[src='../Images/Icons/Doc.gif']"
+decisionSaveBtn: "#btnSave"
+decisionsTable: "#LocateDecisionsGrid"
+recordsCount: "#LocateDecisionsGrid .ag-paging-row-summary-panel span[ref='lbRecordCount']"

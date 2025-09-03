@@ -1,0 +1,104 @@
+ASP_NET_VERSION: "4.0.30319"
+
+retries: 3
+maxTabs: 10
+
+timeouts:
+  ajax: 15000
+  default: 45000
+  element: 20000
+  navigation: 60000
+
+waitOptions:
+  timeout: 30000
+  visible: true
+
+browserOptions:
+  defaultViewport: null
+  headless: false # new
+  # ignoreDefaultArgs: ["--enable-automation"]
+  ignoreHTTPSErrors: true
+  # slowMo: 50
+
+  args:
+    - "--allow-running-insecure-content"
+    - "--auto-open-devtools-for-tabs"
+    - "--disable-default-apps"
+    - "--disable-dev-shm-usage"
+    - "--disable-extensions-file-access-check"
+    - "--disable-extensions"
+    - "--disable-force-compositing-mode"
+    - "--disable-popup-blocking"
+    - "--disable-site-isolation-trials"
+    - "--disable-software-rasterizer"
+    - "--remote-allow-origins=*"
+    - "--start-maximized"
+    - "--verbose"
+    - "--disable-setuid-sandbox"
+    - "--no-sandbox"
+    # - "--ignore-certificate-errors"
+    # - "--ignore-certificate-errors-spki-list"
+    # - "--ignore-ssl-errors"
+    - "--disable-web-security"
+
+    # === DISABLED FEATURES ===
+    - "--disable-features=BlinkGenPropertyTrees"
+    - "--disable-features=BlockInsecurePrivateNetworkRequests"
+    - "--disable-features=IsolateOrigins"
+    - "--disable-features=TranslateUI"
+    - "--disable-features=VizDisplayCompositor"
+
+    # - "--no-sandbox"
+    # - "--disable-setuid-sandbox"
+    # - "--disable-accelerated-2d-canvas"
+    # - "--no-first-run"
+    # - "--no-zygote"
+    # - "--single-process" # Use carefully - can help with memory but may cause instabili"
+    # - "--disable-background-timer-throttling"
+    # - "--disable-backgrounding-occluded-windows"
+    # - "--disable-renderer-backgrounding"
+
+    # === ASP.NET SPECIFIC OPTIMIZATIONS ===
+    # - "--disable-blink-features=AutomationControlled" # Anti-detecti"
+    # - "--no-service-autorun"
+    # - "--password-store=basic"
+    # - "--use-mock-keychain"
+
+    # === STABILITY FOR POSTBACKS ===
+    # - "--disable-dev-tools" # Disable DevTools to prevent issues with ASP.NET postbacks
+    # - "--disable-crash-reporter"
+    # - "--disable-breakpad"
+    # - "--disable-canvas-aa"
+    # - "--disable-2d-canvas-clip-aa"
+    # - "--disable-gl-drawing-for-tests"
+    # - "--disable-logging"
+    # - "--silent"
+
+    # === PERFORMANCE OPTIMIZATIONS ===
+    # - "--disable-ipc-flooding-protection"
+    # - "--disable-hang-monitor"
+    # - "--disable-prompt-on-repost"
+    # - "--disable-domain-reliability"
+    # - "--run-all-compositor-stages-before-draw"
+    # - "--disable-threaded-animation"
+    # - "--disable-threaded-scrolling"
+
+    # === NETWORK OPTIMIZATIONS ===
+    # - "--aggressive-cache-discard"
+    # - "--disable-background-mode"
+    # - "--disable-plugins-discovery"
+    # - "--disable-preconnect"
+
+    # === MEMORY MANAGEMENT (Important for large ViewState) ===
+    # - "--memory-pressure-off"
+    # - "--disable-background-networking"
+    # - "--disable-sync"
+    # - "--disable-translate"
+    # - "--hide-scrollbars"
+    # - "--mute-audio"
+    # - "--no-default-browser-check"
+    # - "--no-pings"
+
+    # - "--disable-accelerated-compositing"
+    # - "--disable-gpu"
+    # - "--window-size=1920,1080"
